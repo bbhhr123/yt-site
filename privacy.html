@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 - YT Uploader</title>
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:760px;margin:60px auto;padding:0 20px;line-height:1.8;color:#222}
+h1{font-size:26px;margin-bottom:8px}
+.sub{color:#666;font-size:14px;margin-bottom:32px}
+h2{font-size:18px;margin-top:32px;border-left:4px solid #1a73e8;padding-left:10px}
+ul{padding-left:22px}
+code{background:#f2f3f5;padding:1px 5px;border-radius:3px;font-size:13px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #eee;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<h1>隐私政策</h1>
+<div class="sub">适用产品：YT Uploader · 生效日期 2026-12-02</div>
+
+<p>本隐私政策说明 YT Uploader（以下简称“本工具”）如何处理数据。本工具为个人自用工具，仅由工具所有者本人使用，不向公众开放注册或使用。</p>
+
+<h2>1. 我们收集哪些数据</h2>
+<p>本工具不收集任何终端用户个人数据。工具运行过程中仅处理以下由所有者本人提供的信息：</p>
+<ul>
+  <li>本地视频文件、封面图片、标题与简介文本（均由所有者本人制作）</li>
+  <li>通过 Google OAuth 获得的访问令牌（access token / refresh token）</li>
+  <li>YouTube Data API 返回的频道信息与视频状态（视频 ID、可见性状态）</li>
+</ul>
+
+<h2>2. 数据用途</h2>
+<p>上述信息仅用于完成“把本地视频上传到所有者本人的 YouTube 频道”这一单一目的，包括上传视频、设置封面、以及在人工审核后调整可见性。数据不会用于广告投放、用户画像、模型训练或任何其他用途。</h2>
+
+<h2>3. 数据存储与保留</h2>
+<ul>
+  <li>OAuth 令牌保存在所有者本人控制的本地电脑与自有服务器上，文件权限设为仅本人可读（<code>chmod 600</code>）。</li>
+  <li>视频与封面文件在处理完成后按预设规则删除，不做长期归档。</li>
+  <li>上传台账仅记录视频 ID 与状态，用于避免重复上传。</li>
+  <li>不建立任何包含第三方个人信息的数据库。</li>
+</ul>
+
+<h2>4. 数据共享</h2>
+<p>本工具不向任何第三方出售、出租、交换或共享数据。数据仅在所有者本人与 Google（YouTube Data API 服务提供方）之间传输，传输经由 HTTPS 加密。Google 对数据的处理适用 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+
+<h2>5. 数据安全</h2>
+<p>令牌文件仅存放于受限目录并设置严格权限；服务器启用防火墙，仅开放必要的 SSH 端口；不在日志中输出完整令牌。</p>
+
+<h2>6. 用户权利与撤销授权</h2>
+<p>所有者可随时访问 <a href="https://myaccount.google.com/permissions">Google 账号第三方授权页</a> 移除本工具的访问权限。移除后本工具立即失去对频道的读写能力，已上传的视频不受影响。如需删除本工具保存的本地令牌文件，直接删除服务器上对应的 <code>tokens/</code> 目录即可。</p>
+
+<h2>7. Google API 服务用户数据政策</h2>
+<p>本工具对 Google API 返回信息的获取与使用遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括“有限使用”要求：仅将数据用于提供或改进本工具面向所有者的功能，不用于其他目的。</p>
+
+<h2>8. 未成年人</h2>
+<p>本工具不面向未成年人，也不主动收集未成年人信息。</p>
+
+<h2>9. 政策变更</h2>
+<p>如本政策发生实质性变更，将在本页面更新并修改顶部生效日期。</h2>
+
+<h2>10. 联系方式</h2>
+<p>隐私相关疑问请联系：<a href="mailto:fuwulianghua@gmail.com">fuwulianghua@gmail.com</a></p>
+
+<p><a href="./index.html">返回首页</a></p>
+
+<footer>YT Uploader · 个人项目 · 非商业服务</footer>
+</body>
+</html>
